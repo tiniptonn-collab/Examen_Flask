@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado Ejercicio 1</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Resultado de la compra</h2>
+
+<p><strong>Nombre:</strong> {{ nombre }}</p>
+<p><strong>Edad:</strong> {{ edad }}</p>
+<p><strong>Tarros comprados:</strong> {{ tarros }}</p>
+<p><strong>Total sin descuento:</strong> ${{ total_sin_descuento }}</p>
+
+{% if porcentaje_descuento > 0 %}
+    <p><strong>Descuento aplicado:</strong> {{ porcentaje_descuento }}%</p>
+    <p><strong>Total a pagar con descuento:</strong> ${{ total_con_descuento }}</p>
+{% else %}
+    <p><strong>No tiene descuento.</strong></p>
+    <p><strong>Total a pagar:</strong> ${{ total_sin_descuento }}</p>
+{% endif %}
+
+<a href="/ejercicio1">Volver al formulario</a><br>
+<a href="/">Volver al menú</a>
+
+</body>
+</html>
